@@ -1512,7 +1512,28 @@
         "marketStatus": "OPEN",
         "fetchedAt": "2026-12-07T06:30:54+09:00"
       }
+    },
+    {
+      "captured_at": "2026-12-07T11:53:59+09:00",
+      "international_gold": {
+        "closePrice": 3807.0,
+        "localTradedAt": "2026-12-06T20:43:47-06:00",
+        "marketStatus": "OPEN",
+        "fetchedAt": "2026-12-07T11:53:59+09:00"
+      },
+      "domestic_gold": {
+        "closePrice": 159980.0,
+        "localTradedAt": "2026-12-07T11:52:58+09:00",
+        "marketStatus": "OPEN",
+        "fetchedAt": "2026-12-07T11:53:59+09:00"
+      },
+      "usdkrw": {
+        "closePrice": 1316.9,
+        "localTradedAt": "2026-12-07T11:52:32+09:00",
+        "marketStatus": "OPEN",
+        "fetchedAt": "2026-12-07T11:53:59+09:00"
+      }
     }
   ],
-  "updated_at": "2026-12-07T06:30:54+09:00"
+  "updated_at": "2026-12-07T11:53:59+09:00"
 }
