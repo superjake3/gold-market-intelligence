@@ -1,8 +1,8 @@
 {
   "source": "KRX Open API",
-  "base_date": "20261210",
-  "price_krw_g": 161100.0,
-  "change_krw": "1010",
-  "change_rate": "0.63",
-  "fetched_at": "2026-12-11T09:02:54+09:00"
+  "base_date": "20261214",
+  "price_krw_g": 158230.0,
+  "change_krw": "1270",
+  "change_rate": "0.81",
+  "fetched_at": "2026-12-15T12:32:30+09:00"
 }
