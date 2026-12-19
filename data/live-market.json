@@ -1,12 +1,12 @@
 {
   "source": "Naver Finance public market-index data",
-  "fetched_at": "2026-12-19T07:00:15+09:00",
+  "fetched_at": "2026-12-19T10:19:41+09:00",
   "international_gold": {
-    "closePrice": 3669.1,
-    "localTradedAt": "2026-12-18T15:05:00-06:00",
-    "marketStatus": "OPEN",
-    "fetchedAt": "2026-12-19T07:00:15+09:00",
-    "lastCheckedAt": "2026-12-19T07:00:15+09:00"
+    "closePrice": 3675.1,
+    "localTradedAt": "2026-12-18T16:05:00-06:00",
+    "marketStatus": "CLOSE",
+    "fetchedAt": "2026-12-19T10:19:41+09:00",
+    "lastCheckedAt": "2026-12-19T10:19:41+09:00"
   },
   "domestic_gold": {
     "closePrice": 159270.0,
@@ -19,9 +19,9 @@
     "closePrice": 1345.0,
     "localTradedAt": "2026-12-19T06:48:38+09:00",
     "marketStatus": "OPEN",
-    "fetchedAt": "2026-12-19T07:00:15+09:00",
-    "lastCheckedAt": "2026-12-19T07:00:15+09:00"
+    "fetchedAt": "2026-12-19T10:19:41+09:00",
+    "lastCheckedAt": "2026-12-19T10:19:41+09:00"
   },
-  "last_attempt_at": "2026-12-19T07:00:15+09:00",
+  "last_attempt_at": "2026-12-19T10:19:41+09:00",
   "errors": {}
 }
