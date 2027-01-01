@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-31T14:46:03+09:00",
+  "fetched_at": "2027-01-01T15:07:02+09:00",
   "note": "각 지표의 latest.date는 실제 통계 기준일이며 fetched_at은 수집 시각입니다.",
   "indicators": {
     "us_10y_yield": {
@@ -11,10 +11,6 @@
       "source": "Federal Reserve Economic Data (FRED)",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "observations": [
-        {
-          "date": "2025-05-22",
-          "value": 4.54
-        },
         {
           "date": "2025-05-23",
           "value": 4.51
@@ -1610,15 +1606,19 @@
         {
           "date": "2026-12-29",
           "value": 5.07
+        },
+        {
+          "date": "2026-12-30",
+          "value": 5.06
         }
       ],
       "latest": {
-        "date": "2026-12-29",
-        "value": 5.07
+        "date": "2026-12-30",
+        "value": 5.06
       },
       "previous": {
-        "date": "2026-12-28",
-        "value": 5.04
+        "date": "2026-12-29",
+        "value": 5.07
       }
     },
     "us_10y_real_yield": {
@@ -1629,10 +1629,6 @@
       "source": "Federal Reserve Economic Data (FRED)",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
       "observations": [
-        {
-          "date": "2025-05-22",
-          "value": 2.2
-        },
         {
           "date": "2025-05-23",
           "value": 2.18
@@ -3228,15 +3224,19 @@
         {
           "date": "2026-12-29",
           "value": 2.89
+        },
+        {
+          "date": "2026-12-30",
+          "value": 2.9
         }
       ],
       "latest": {
-        "date": "2026-12-29",
-        "value": 2.89
+        "date": "2026-12-30",
+        "value": 2.9
       },
       "previous": {
-        "date": "2026-12-28",
-        "value": 2.87
+        "date": "2026-12-29",
+        "value": 2.89
       }
     },
     "usd_broad_index": {
@@ -5117,10 +5117,6 @@
       "source_url": "https://ecos.bok.or.kr/",
       "observations": [
         {
-          "date": "202112",
-          "value": 1.0
-        },
-        {
           "date": "202201",
           "value": 1.25
         },
@@ -5375,10 +5371,6 @@
       "source": "한국은행 경제통계시스템(ECOS)",
       "source_url": "https://ecos.bok.or.kr/",
       "observations": [
-        {
-          "date": "202112",
-          "value": 104.04
-        },
         {
           "date": "202201",
           "value": 104.85
